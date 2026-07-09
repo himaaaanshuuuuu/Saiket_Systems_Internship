@@ -49,7 +49,6 @@ Java-Development-Internship/
 ├── Task4_NumberGuessingGame.java
 ├── Task5_TextFileAnalyzer.java
 ├── Task6_BasicBankingSystem.java
-├── sample.txt
 └── README.md
 ```
 
